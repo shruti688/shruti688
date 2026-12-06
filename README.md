@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Shruti Homkar 👋
 
-<!--
-**shruti688/shruti688** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring **Data Analyst** from Pune, India. I turn raw data into clear insights and dashboards.
 
-Here are some ideas to get you started:
+## 🎓 About Me
+- BE in Electronics & Telecommunication Engineering, Bharati Vidyapeeth College of Engineering, Kolhapur (2026)
+- Currently pursuing Data Science & Data Analytics training at IT Vedant
+- Looking for a Data Analyst internship / fresher role
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- **Databases:** SQL, MySQL
+- **BI & Visualization:** Power BI, DAX, Power Query
+- **Spreadsheets:** Advanced Excel
+- **Learning:** Python, Pandas, Data Science fundamentals
+
+## 📊 Featured Projects
+- **[Hospital Analysis Dashboard](https://github.com/shruti688/hospital-analysis-powerbi)**: Power BI dashboard with KPI cards, slicers (admission type, gender, age) and interactive charts
+- **[SQL Practice](https://github.com/shruti688/sql-practice)**: Queries from basics to joins, subqueries and window functions
+
+## 📫 Connect with me
+- LinkedIn: [shruti-homkar](https://www.linkedin.com/in/shruti-homkar-041587252)
+- GitHub: [shruti688](https://github.com/shruti688)
+
