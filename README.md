@@ -1,23 +1,52 @@
 # Hi, I'm Shruti Homkar 👋
 
-Aspiring **Data Analyst** from Pune, India. I turn raw data into clear insights and dashboards.
+**Aspiring Data Analyst** | Pune, Maharashtra
 
-## 🎓 About Me
-- BE in Electronics & Telecommunication Engineering, Bharati Vidyapeeth College of Engineering, Kolhapur (2026)
-- Currently pursuing Data Science & Data Analytics training at IT Vedant
-- Looking for a Data Analyst internship / fresher role
+Electronics & Telecommunication Engineering graduate (2026, 85%) focused on Data Analytics. I build interactive dashboards, write SQL queries and turn raw data into business insights.
 
-## 🛠️ Skills
-- **Databases:** SQL, MySQL
-- **BI & Visualization:** Power BI, DAX, Power Query
-- **Spreadsheets:** Advanced Excel
-- **Learning:** Python, Pandas, Data Science fundamentals
+## 🛠️ Technical Skills
 
-## 📊 Featured Projects
-- **[Hospital Analysis Dashboard](https://github.com/shruti688/hospital-analysis-powerbi)**: Power BI dashboard with KPI cards, slicers (admission type, gender, age) and interactive charts
-- **[SQL Practice](https://github.com/shruti688/sql-practice)**: Queries from basics to joins, subqueries and window functions
+- **SQL (MySQL):** SELECT, WHERE, GROUP BY, HAVING, JOINs, Subqueries, CTEs, Window Functions, CASE
+- **Power BI:** DAX Measures, Calculated Columns, Power Query, Data Modeling, KPI Cards, Interactive Dashboards
+- **Microsoft Excel:** Advanced Excel, Data Cleaning, Data Analysis, Pivot Tables, Charts
+- **Analytics:** Data Transformation, Data Visualization, Business Insights, Analytical Reporting
+- **Tools:** MySQL, Power BI, Microsoft Excel, GitHub
+
+## 📊 Projects
+
+### 🏥 [Healthcare Analytics Dashboard](https://github.com/shruti688/healthcare-analytics-dashboard)
+**Tools:** Power BI, Power Query, DAX
+- Cleaned and transformed data using Power Query to improve quality and consistency
+- Created DAX measures and calculated columns to analyze patient demographics and healthcare trends
+- Designed an interactive multi-page dashboard with KPI cards, charts and slicers
+- Analyzed patient distribution, clinical metrics and treatment patterns
+
+### 🛒 [E-Commerce Sales Analysis](https://github.com/shruti688/ecommerce-sales-analysis-sql)
+**Tools:** MySQL
+- Designed relational tables for Customers, Products, Orders and Order Details
+- Performed analysis using JOINs, GROUP BY, HAVING and CASE statements
+- Applied CTEs, Subqueries and Window Functions for advanced analysis
+- Analyzed customer purchasing behavior, product performance, sales trends and order status
+
+### 👗 [Myntra Sales Dashboard](https://github.com/shruti688/myntra-sales-dashboard-excel)
+**Tools:** Microsoft Excel
+- Analyzed sales across product categories, brands, gender, cities and monthly trends
+- Used Advanced Excel to organize, clean and analyze sales data
+- Built an interactive dashboard with charts, filters and KPI indicators
+- Presented sales and quantity insights to understand business performance
+
+## 🎓 Education & Training
+
+- **B.E. in Electronics & Telecommunication Engineering** (2026, 85%), Bharati Vidyapeeth College of Engineering, Kolhapur
+- **Data Science & Data Analytics Training** (Ongoing), IT Vedant
+
+## 🤝 Soft Skills
+
+Problem-Solving • Analytical Thinking • Communication • Teamwork • Adaptability • Quick Learning
 
 ## 📫 Connect with me
-- LinkedIn: [shruti-homkar](https://www.linkedin.com/in/shruti-homkar-041587252)
-- GitHub: [shruti688](https://github.com/shruti688)
 
+- 💼 LinkedIn: [shruti-homkar](https://www.linkedin.com/in/shruti-homkar-041587252)
+- 📧 Email: shrutihomkar@gmail.com
+
+⭐ Open to Data Analyst internship opportunities. Let's connect!
